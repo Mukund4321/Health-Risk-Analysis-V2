@@ -1,0 +1,5 @@
+Flask==3.0.3
+flask-cors==4.0.1
+numpy==1.26.4
+opencv-python==4.10.0.84
+reportlab==4.2.2
